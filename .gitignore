@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Generated TPC-DS warehouse and other data (TPC license + size).
+# Rebuild with: python -c "from datapilot.warehouse import build; build('data/wh.duckdb', 1.0)"
+data/
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.csv
+*.dat
+dp_rc_*/
+
+# Certified-query memory written by the agent at runtime
+memory*.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
